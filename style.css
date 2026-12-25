@@ -918,3 +918,55 @@ footer p {
     font-size: 13px;
     line-height: 1.5;
 }
+/* =====================================
+   TESTIMONIALS SECTION
+   ===================================== */
+
+.testimonials {
+    text-align: center;
+}
+
+.testimonials .section-heading {
+    max-width: 760px;
+    margin: 0 auto 36px;
+}
+
+.testimonials .section-heading h2 {
+    margin-bottom: 14px;
+}
+
+.testimonial-card {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 38px 32px;
+    background: linear-gradient(145deg, #101d33, #0b1426);
+    border: 1px solid rgba(7, 156, 255, 0.30);
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.22);
+}
+
+.testimonial-icon {
+    color: #079cff;
+    font-size: 64px;
+    line-height: 1;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.testimonial-card h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.testimonial-card p {
+    color: #b7c4d6;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+    .testimonial-card {
+        padding: 28px 20px;
+    }
+}
