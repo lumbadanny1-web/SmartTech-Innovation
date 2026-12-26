@@ -917,8 +917,7 @@ footer p {
     color: #b7c4d6;
     font-size: 13px;
     line-height: 1.5;
-}
-/* =====================================
+}/* =====================================
    TESTIMONIALS SECTION
    ===================================== */
 
@@ -968,5 +967,143 @@ footer p {
 @media (max-width: 600px) {
     .testimonial-card {
         padding: 28px 20px;
+    }
+}/* =====================================
+   COMPANY ACHIEVEMENTS SECTION
+   ===================================== */
+
+.achievements {
+    text-align: center;
+}
+
+.achievements .section-heading {
+    max-width: 760px;
+    margin: 0 auto 40px;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.achievement-card {
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #101d33, #0b1426);
+    border: 1px solid rgba(7, 156, 255, 0.30);
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.20);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+    border-color: #079cff;
+}
+
+.achievement-card h3 {
+    color: #079cff;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.achievement-card h4 {
+    color: #ffffff;
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.achievement-card p {
+    color: #b7c4d6;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .achievements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-card {
+        padding: 30px 22px;
+    }
+}/* =====================================
+   PERSONAL PORTFOLIO SECTION
+   ===================================== */
+
+.portfolio {
+    text-align: center;
+}
+
+.portfolio .section-heading {
+    max-width: 760px;
+    margin: 0 auto 40px;
+}
+
+.portfolio-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.portfolio-card {
+    padding: 30px;
+    text-align: left;
+    background: linear-gradient(145deg, #101d33, #0b1426);
+    border: 1px solid rgba(7, 156, 255, 0.30);
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.20);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    border-color: #079cff;
+}
+
+.portfolio-card h3 {
+    color: #079cff;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.portfolio-card p {
+    color: #b7c4d6;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.portfolio-card strong {
+    color: #ffffff;
+}
+
+.portfolio-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.portfolio-skills span {
+    padding: 9px 13px;
+    color: #b7c4d6;
+    background: rgba(7, 156, 255, 0.08);
+    border: 1px solid rgba(7, 156, 255, 0.30);
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .portfolio-content {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-card {
+        padding: 25px 20px;
     }
 }
